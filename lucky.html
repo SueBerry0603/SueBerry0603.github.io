@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>幸运增量 | 系统设计 · SueBerry</title>
+    <meta name="description" content="《幸运增量》是一款网页增量游戏原型。在 SimpleMkt 的 PRISM 拆包交互基础上设计了抽取、结算和成长系统。玩家免费抽卡，奖品自动折算为金币。花费金币升级技能树，获取单次抽卡的更高收益">
+    <meta name="theme-color" content="#f9faf7">
+    <link rel="icon" href="assets/shared/berry.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <script defer src="site.js"></script>
+    <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="casebook.css"><script defer src="casebook.js"></script></head>
+  <body id="top" class="case lucky casebook">
+    <a href="#main" class="skip">跳到正文</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="SueBerry 作品集首页"><img class="berry" src="assets/shared/berry.svg" width="35" height="35" alt="">SueBerry</a>
+        <button type="button" class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="topnav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+        <nav id="topnav" aria-label="主导航">
+          <a href="index.html#works" aria-current="page">作品集</a>
+          <a href="index.html#experience">游戏经历</a>
+          <a href="index.html#analysis">游戏拆解</a>
+          <a href="about.html">关于我</a>
+          <a class="gh" aria-label="SueBerry 的 GitHub 主页（新窗口）" href="https://github.com/SueBerry0603" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .8C5.7.8.6 6 .6 12.3c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.1-3.1 0 0-.5-1.3.2-3.1 0 0 .9-.3 3.2 1.2a10.6 10.6 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.8.2 3.1.2 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.8-10.8C23.5 6 18.3.8 12 .8Z"></path></svg><span>GitHub</span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+   <section class="mast" aria-labelledby="game-name">
+    <div class="scene"><div class="art" role="img" aria-label="《幸运增量》试玩画面中的红色 PRISM 卡包"><img class="backdrop" src="assets/lucky/preview.webp" srcset="assets/lucky/preview-800.webp 800w, assets/lucky/preview.webp 2088w" sizes="(max-width: 720px) 155vw, (max-width: 1757px) 95vw, 1680px" width="2088" height="1020" alt="" draggable="false"></div></div>
+    <div class="wrap dossier"><div class="game-meta"><span>抽卡增量</span><span>Web / 浏览器</span></div><h1 id="game-name">幸运增量</h1><p class="statement">每抽都出最高品质，还想抽吗？</p><p class="pitch"><span>我想知道，当稀有度不再制造悬念</span>，<wbr><span>玩家还会不会期待下一次开包。</span></wbr></p>
+     <div class="actions"><a class="quick" href="play-lucky.html" aria-label="在线试玩《幸运增量》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"></path></svg>在线试玩</a><a href="#gallery" data-open><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="8" cy="10" r="2"></circle><path d="m3 18 5-4 4 3 5-6 5 5"></path></svg>实机截图</a></div>
+    </div>
+   </section>
+   <div class="wrap brief">
+     <section class="synopsis"><h2>项目总览</h2><p><span class="unit">《幸运增量》</span>是一款网页<span class="unit">增量</span><span class="unit">游戏</span>原型。在 <span class="unit">SimpleMkt 的 PRISM</span> 拆包交互基础上<span class="unit">设计</span>了抽取、结算和<span class="unit">成长系统</span>。<span class="unit">玩家</span>免费抽卡，奖品自动折算为金币。花费金币升级<span class="unit">技能树</span>，获取单次抽卡的更高<span class="unit">收益</span></p></section>
+     <section class="core" id="loop" aria-labelledby="cycle-label">
+       <div class="core-heading"><h2 id="cycle-label">核心循环</h2><p><span class="unit">开包</span>免费，<span class="unit">收益</span>升级<span class="unit">技能树</span></p></div>
+       <div class="route"><ol><li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#351850" d="M4 1h10v1h-10zM3 2h1v1h-1zM13 2h1v1h-1zM3 3h1v1h-1zM13 3h1v1h-1zM3 4h11v1h-11zM3 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM13 6h1v1h-1zM3 7h1v1h-1zM13 7h1v1h-1zM3 8h1v1h-1zM13 8h1v1h-1zM3 9h1v1h-1zM13 9h1v1h-1zM3 10h1v1h-1zM13 10h1v1h-1zM3 11h1v1h-1zM13 11h1v1h-1zM3 12h1v1h-1zM13 12h1v1h-1zM3 13h11v1h-11zM3 14h1v1h-1zM13 14h1v1h-1zM3 15h11v1h-11z"></path><path fill="#7c46c4" d="M11 11h1v1h-1zM10 12h3v1h-3zM10 14h3v1h-3z"></path><path fill="#d495ff" d="M11 3h2v1h-2zM8 5h3v1h-3zM7 6h1v1h-1zM9 6h2v1h-2zM6 7h1v1h-1zM10 7h1v1h-1zM5 8h1v1h-1zM5 9h1v1h-1zM6 10h1v1h-1zM10 10h3v1h-3zM6 11h2v1h-2zM9 11h2v1h-2zM12 11h1v1h-1zM6 12h4v1h-4zM5 14h1v1h-1z"></path><path fill="#fff9ff" d="M4 2h3v1h-3zM5 5h3v1h-3zM5 6h2v1h-2zM5 7h1v1h-1zM8 8h1v1h-1zM4 14h1v1h-1z"></path><path fill="#ffcf38" d="M8 6h1v1h-1zM7 7h3v1h-3zM6 8h2v1h-2zM9 8h2v1h-2zM6 9h5v1h-5zM7 10h3v1h-3zM8 11h1v1h-1z"></path><path fill="#ff77c0" d="M7 2h4v1h-4zM4 3h4v1h-4zM11 5h2v1h-2zM11 6h2v1h-2zM11 7h2v1h-2zM11 8h2v1h-2zM11 9h2v1h-2zM4 10h2v1h-2zM4 11h2v1h-2zM4 12h2v1h-2zM6 14h4v1h-4z"></path><path fill="#56d9ef" d="M11 2h2v1h-2zM8 3h3v1h-3zM4 5h1v1h-1zM4 6h1v1h-1zM4 7h1v1h-1zM4 8h1v1h-1zM4 9h1v1h-1z"></path></svg><strong>点击或蓄力</strong><span>长按能积攒多次抽取</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#351850" d="M13 2h1v1h-1zM4 3h7v1h-7zM12 3h1v1h-1zM14 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM15 4h1v1h-1zM3 5h1v1h-1zM11 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM11 6h1v1h-1zM3 7h1v1h-1zM11 7h1v1h-1zM3 8h1v1h-1zM11 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM3 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM2 12h2v1h-2zM11 12h1v1h-1zM13 12h1v1h-1zM15 12h1v1h-1zM1 13h1v1h-1zM3 13h2v1h-2zM11 13h1v1h-1zM14 13h1v1h-1zM2 14h1v1h-1zM4 14h7v1h-7z"></path><path fill="#7c46c4" d="M8 11h2v1h-2zM6 12h5v1h-5z"></path><path fill="#d495ff" d="M9 4h2v1h-2zM9 5h2v1h-2zM10 6h1v1h-1zM10 8h1v1h-1zM9 9h2v1h-2zM6 10h1v1h-1zM8 10h3v1h-3zM5 11h3v1h-3zM10 11h1v1h-1zM4 12h2v1h-2zM10 13h1v1h-1z"></path><path fill="#fff9ff" d="M13 3h1v1h-1zM4 4h5v1h-5zM4 5h1v1h-1zM7 8h1v1h-1zM14 12h1v1h-1zM5 13h5v1h-5z"></path><path fill="#ffcf38" d="M12 4h3v1h-3zM7 6h1v1h-1zM6 7h3v1h-3zM5 8h2v1h-2zM8 8h2v1h-2zM6 9h3v1h-3zM7 10h1v1h-1zM2 13h1v1h-1z"></path><path fill="#ff77c0" d="M5 5h4v1h-4zM4 6h3v1h-3zM8 6h2v1h-2zM4 7h2v1h-2zM9 7h2v1h-2zM4 8h1v1h-1zM4 9h2v1h-2zM4 10h2v1h-2z"></path><path fill="#56d9ef" d="M4 11h1v1h-1z"></path></svg><strong>翻牌揭晓</strong><span>追加卡包或提升品质</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#351850" d="M6 2h6v1h-6zM4 3h2v1h-2zM12 3h2v1h-2zM3 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM15 5h1v1h-1zM2 6h1v1h-1zM15 6h1v1h-1zM1 7h1v1h-1zM16 7h1v1h-1zM1 8h1v1h-1zM16 8h1v1h-1zM1 9h1v1h-1zM16 9h1v1h-1zM1 10h1v1h-1zM16 10h1v1h-1zM2 11h1v1h-1zM15 11h1v1h-1zM2 12h1v1h-1zM15 12h1v1h-1zM3 13h1v1h-1zM15 13h1v1h-1zM4 14h2v1h-2zM12 14h2v1h-2zM6 15h6v1h-6z"></path><path fill="#fff9ff" d="M6 3h2v1h-2zM4 4h2v1h-2zM3 5h1v1h-1zM3 6h1v1h-1zM2 7h1v1h-1zM8 7h2v1h-2zM8 8h1v1h-1zM8 9h1v1h-1z"></path><path fill="#ffcf38" d="M8 3h4v1h-4zM6 4h6v1h-6zM13 4h1v1h-1zM4 5h2v1h-2zM11 5h2v1h-2zM14 5h1v1h-1zM4 6h1v1h-1zM7 6h4v1h-4zM12 6h1v1h-1zM3 7h1v1h-1zM6 7h2v1h-2zM10 7h1v1h-1zM12 7h2v1h-2zM2 8h2v1h-2zM5 8h3v1h-3zM9 8h2v1h-2zM12 8h2v1h-2zM2 9h2v1h-2zM5 9h3v1h-3zM9 9h2v1h-2zM12 9h2v1h-2zM2 10h2v1h-2zM5 10h6v1h-6zM12 10h2v1h-2zM3 11h1v1h-1zM5 11h6v1h-6zM12 11h1v1h-1zM3 12h2v1h-2zM10 12h3v1h-3zM5 13h7v1h-7z"></path><path fill="#ff8856" d="M12 4h1v1h-1zM6 5h5v1h-5zM13 5h1v1h-1zM5 6h2v1h-2zM11 6h1v1h-1zM13 6h2v1h-2zM4 7h2v1h-2zM11 7h1v1h-1zM14 7h2v1h-2zM4 8h1v1h-1zM11 8h1v1h-1zM14 8h2v1h-2zM4 9h1v1h-1zM11 9h1v1h-1zM14 9h2v1h-2zM4 10h1v1h-1zM11 10h1v1h-1zM14 10h2v1h-2zM4 11h1v1h-1zM11 11h1v1h-1zM13 11h2v1h-2zM5 12h5v1h-5zM13 12h2v1h-2zM4 13h1v1h-1zM12 13h3v1h-3zM6 14h6v1h-6z"></path></svg><strong>自动结算</strong><span>奖品折算成金币</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#351850" d="M8 1h2v1h-2zM7 2h1v1h-1zM10 2h1v1h-1zM6 3h1v1h-1zM11 3h1v1h-1zM5 4h1v1h-1zM12 4h1v1h-1zM6 5h1v1h-1zM11 5h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM8 7h2v1h-2zM8 8h2v1h-2zM3 9h12v1h-12zM3 10h1v1h-1zM14 10h1v1h-1zM2 11h3v1h-3zM13 11h3v1h-3zM1 12h1v1h-1zM5 12h1v1h-1zM12 12h1v1h-1zM16 12h1v1h-1zM1 13h1v1h-1zM5 13h1v1h-1zM12 13h1v1h-1zM16 13h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM3 15h1v1h-1zM14 15h1v1h-1z"></path><path fill="#7c46c4" d="M4 13h1v1h-1zM3 14h1v1h-1zM14 14h1v1h-1z"></path><path fill="#d495ff" d="M10 4h2v1h-2zM9 5h2v1h-2zM8 6h2v1h-2zM2 12h1v1h-1zM2 13h2v1h-2z"></path><path fill="#fff9ff" d="M8 2h2v1h-2zM7 3h1v1h-1zM6 4h1v1h-1zM3 12h2v1h-2zM13 12h2v1h-2z"></path><path fill="#ff77c0" d="M15 12h1v1h-1zM13 13h3v1h-3z"></path><path fill="#56d9ef" d="M8 3h3v1h-3zM7 4h3v1h-3zM7 5h2v1h-2z"></path></svg><strong>选择升级</strong><span>提高数量、价值或幸运</span></li>
+</ol><div class="return-line"><span>带着新的倍率与概率，再开一包</span></div></div>
+     </section>
+   </div>
+   <div class="wrap chapters" role="region" aria-label="项目资料">
+    <section id="design" class="study">
+     <div class="essay" id="notes">
+       <div class="topic">玩家心理</div><h2><span class="unit">玩家渴望的是抽卡的结果，</span><span class="unit">还是抽卡本身？</span></h2><p>本作将抽卡的结果作为<span class="unit">增量</span>，试图探索<span class="unit">玩家</span>对抽卡的热情是在结果还是过程</p>
+<p>随着抽卡次数增加，<span class="unit">玩家</span>获得<span class="unit">最高品质</span>将是常态，此时<span class="unit">玩家</span>是否还愿意<span class="unit">提升</span>获得资源<span class="unit">提升</span>抽卡价值，是本作希望考察的</p><section class="subpoint"><div class="topic">数值设计</div><h2><span class="unit">玩家对零提升的忍耐上限</span></h2><p><span class="unit">玩家</span>平均<span class="unit">每五到十次抽卡</span>，就可以获得<span class="unit">一次</span>提高<span class="unit">增量</span>的机会</p></section>
+     </div>
+     <div class="album" id="gallery" aria-label="幸运增量实机截图" data-initial="1">
+            <div class="album-nav"><strong>实机画面</strong><span class="count">1 / 5</span>
+              <div class="tools">
+                <button data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button>
+                <button data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+              </div>
+            </div>
+            <button class="main-shot" aria-label="放大查看截图"><img src="assets/lucky/pack.webp" alt="长按蓄力"><span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path></svg></span></button>
+            <div class="thumbs">
+              <button data-text="长按卡包积累抽取次数，等待追加、升档等事件，松手后统一揭晓。" aria-pressed="true" aria-label="查看长按蓄力"><img src="assets/lucky/pack.webp" alt="长按蓄力" loading="lazy"></button>
+              <button data-text="大批量开奖时，先用五张代表牌保留翻牌的仪式感。" aria-pressed="false" aria-label="查看本轮揭晓"><img src="assets/lucky/reveal.webp" alt="本轮揭晓" loading="lazy"></button>
+              <button data-text="想知道收益来自哪里，可以继续查看本轮各档奖品的明细。" aria-pressed="false" aria-label="查看奖品明细"><img src="assets/lucky/detail.webp" alt="奖品明细" loading="lazy"></button>
+              <button data-text="数量、价值与幸运分开成长，蓄力和事件节点改变每轮抽取方式。" aria-pressed="false" aria-label="查看技能树"><img src="assets/lucky/tree.webp" alt="技能树" loading="lazy"></button>
+              <button data-text="结算后金币回到可用余额，累计收入单独保留，升级消费不会倒扣通关进度。" aria-pressed="false" aria-label="查看收益到账"><img src="assets/lucky/payout.webp" alt="收益到账" loading="lazy"></button>
+            </div>
+            <p class="cap" aria-live="polite"><strong>长按蓄力</strong><span>长按卡包积累抽取次数，等待追加、升档等事件，松手后统一揭晓。</span></p>
+          </div>
+    </section>
+    <section id="mechanic" class="workbench draw" aria-labelledby="demo-name">
+      <div class="lab" data-kind="lucky">
+        <div class="demo-copy"><h2 id="demo-name">幸运如何改变奖池</h2>
+          <p class="guide">拖动幸运值，查看各品质的抽取概率。</p>
+          <label for="luck">幸运值 <output id="luckval" for="luck">40</output></label><input type="range" id="luck" min="0" max="120" step="5" value="40"><div class="scale"><span>0</span><span>40</span><span>80</span><span>120</span></div>
+          <p class="explain" aria-live="polite"></p>
+          <p class="source">按试玩版基础奖池计算，不含本轮事件引发的升档。拆包交互基于 <span class="unit">SimpleMkt 的 PRISM</span> 项目。</p>
+        </div>
+        <div class="odds">
+                <div><span>普通</span>
+                  <div class="meter"><i></i></div><b></b>
+                </div>
+                <div><span>稀有</span>
+                  <div class="meter"><i></i></div><b></b>
+                </div>
+                <div><span>全息</span>
+                  <div class="meter"><i></i></div><b></b>
+                </div>
+                <div><span>超稀有</span>
+                  <div class="meter"><i></i></div><b></b>
+                </div>
+                <div><span>秘藏</span>
+                  <div class="meter"><i></i></div><b></b>
+                </div>
+              </div>
+      </div>
+     </section>
+    <section id="systems" class="rulebook">
+      <div class="rules-head"><h2>系统介绍</h2></div>
+      <table aria-label="幸运增量的系统规则与玩家选择"><thead><tr><th scope="col">《幸运增量》</th><th scope="col">规则设计</th><th scope="col">规则如何影响玩家</th></tr></thead>
+       <tbody><tr><th scope="row">抽取与结算</th><td data-heading="规则设计"><p>每包免费。金币余额用来升级，累计收入用来<span class="unit">解锁</span>阶段、判断通关。</p></td><td data-heading="规则如何影响玩家"><p>花掉积蓄也不会推迟通关。<span class="unit">玩家</span>可以放心试<span class="unit">一次</span>新的升级路线。</p></td></tr>
+<tr><th scope="row">数量与价值</th><td data-heading="规则设计"><p><span class="unit">数量</span>从一张扩到三张。基础价值每升一级，增加<span class="unit"> 30%</span> 的初始价值。</p></td><td data-heading="规则如何影响玩家"><p><span class="unit">数量</span>增加翻到好牌的机会，价值让普通的一包也赚得更多。</p></td></tr>
+<tr><th scope="row">幸运与品质</th><td data-heading="规则设计"><p>幸运影响<span class="unit">品质</span>、事件、幸运暴击</p></td><td data-heading="规则如何影响玩家"><p>不可控的<span class="unit">增量</span><span class="unit">提升</span>方式</p></td></tr>
+<tr><th scope="row">蓄力与揭晓</th><td data-heading="规则设计"><p>按住卡包积攒抽取，期间有机会追加卡包、<span class="unit">提升</span><span class="unit">品质</span>，后期还能整轮增值。</p><p>松手集中开奖。蓄力开出超过<span class="unit"> 10 张</span>时，只翻<span class="unit"> 5 张</span>代表牌，全部奖品照常结算。</p></td><td data-heading="规则如何影响玩家"><p>减少<span class="unit">玩家</span><span class="unit">重复</span>点击次数</p></td></tr>
+</tbody>
+      </table>
+     </section>
+    <div class="continue">
+          <a href="index.html#works"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>作品总览</a>
+          <a href="starwing.html">下一款 <strong>星翼远征</strong> <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></a>
+        </div>
+   </div>
+ </main><dialog class="zoom" aria-label="实机画面大图">
+      <div class="zoom-bar"><span class="count"></span>
+        <button class="close" aria-label="关闭大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"></path></svg></button>
+      </div>
+      <div class="zoom-body">
+        <button data-step="-1" aria-label="上一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button><img alt="">
+        <button data-step="1" aria-label="下一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+      </div>
+      <p class="cap" aria-live="polite"><strong></strong><span></span></p>
+    </dialog>
+    <footer class="wrap foot"><span>© 2026 SueBerry</span>
+      <a href="#top">回到顶部 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"></path></svg></a>
+    </footer>
+  </body>
+</html>

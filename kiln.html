@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>一间窑坊 | 系统设计 · SueBerry</title>
+    <meta name="description" content="《一间窑坊》是两人合作开发的景德镇制瓷题材放置经营游戏，参加波克城市 AI 游戏创作大赛。玩家经营一间窑坊，从揉泥、拉坯做到开窑出货，靠卖瓷器和接订单添置工具、雇用帮工。">
+    <meta name="theme-color" content="#f9faf7">
+    <link rel="icon" href="assets/shared/berry.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <script defer src="site.js"></script>
+    <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="casebook.css"><script defer src="casebook.js"></script></head>
+  <body id="top" class="case kiln casebook">
+    <a href="#main" class="skip">跳到正文</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="SueBerry 作品集首页"><img class="berry" src="assets/shared/berry.svg" width="35" height="35" alt="">SueBerry</a>
+        <button type="button" class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="topnav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+        <nav id="topnav" aria-label="主导航">
+          <a href="index.html#works" aria-current="page">作品集</a>
+          <a href="index.html#experience">游戏经历</a>
+          <a href="index.html#analysis">游戏拆解</a>
+          <a href="about.html">关于我</a>
+          <a class="gh" aria-label="SueBerry 的 GitHub 主页（新窗口）" href="https://github.com/SueBerry0603" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .8C5.7.8.6 6 .6 12.3c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.1-3.1 0 0-.5-1.3.2-3.1 0 0 .9-.3 3.2 1.2a10.6 10.6 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.8.2 3.1.2 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.8-10.8C23.5 6 18.3.8 12 .8Z"></path></svg><span>GitHub</span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+   <section class="mast" aria-labelledby="game-name">
+    <div class="scene"><div class="art" role="img" aria-label="《一间窑坊》启动页，窑形标志和游戏名映在窗边的窑坊里"><img class="backdrop" src="assets/kiln/preview.webp" srcset="assets/kiln/preview-800.webp 800w, assets/kiln/preview.webp 1600w" sizes="(max-width: 720px) 155vw, (max-width: 1757px) 95vw, 1680px" width="1600" height="1000" alt="" draggable="false"></div></div>
+    <div class="wrap dossier"><div class="game-meta"><span>制瓷放置经营</span><span>Unity / Windows</span><span>两人合作</span></div><h1 id="game-name">一间窑坊</h1><p class="statement">挂机能赚钱，手作有去处</p><p class="pitch"><span>六道工艺与三种生产方式共存</span>，<wbr><span>构筑多而不乱的生产系统</span></wbr></p>
+     <div class="actions"><a class="quick" href="#mechanic" aria-label="工序演示《一间窑坊》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 6Q7 2 2 5v15q5-3 10 1 5-4 10-1V5q-5-3-10 1v15"></path></svg>工序演示</a><a href="#gallery" data-open><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="8" cy="10" r="2"></circle><path d="m3 18 5-4 4 3 5-6 5 5"></path></svg>实机截图</a></div>
+    </div>
+   </section>
+   <div class="wrap brief">
+     <section class="synopsis"><h2>项目总览</h2><p><span class="unit">《一间窑坊》</span>是两人合作开发的<span class="unit">景德镇</span><span class="unit">制瓷</span>题材放置<span class="unit">经营</span><span class="unit">游戏</span>，参加<span class="unit">波克城市AI游戏创作大赛</span>。<span class="unit">玩家</span><span class="unit">经营</span>一间窑坊，从揉泥、拉坯做到<span class="unit">开窑出货</span>，靠卖瓷器和接订单添置工具、<span class="unit">雇用</span>帮工。</p></section>
+     <section class="core" id="loop" aria-labelledby="cycle-label">
+       <div class="core-heading"><h2 id="cycle-label">核心循环</h2><p>从一团泥到一笔订单，器物贯穿始终。</p></div>
+       <div class="route"><ol><li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#233c42" d="M6 1h6v1h-6zM5 2h1v1h-1zM12 2h1v1h-1zM6 3h1v1h-1zM11 3h1v1h-1zM5 4h1v1h-1zM12 4h1v1h-1zM4 5h1v1h-1zM13 5h1v1h-1zM3 6h1v1h-1zM14 6h1v1h-1zM3 7h1v1h-1zM14 7h1v1h-1zM3 8h1v1h-1zM14 8h1v1h-1zM3 9h1v1h-1zM14 9h1v1h-1zM4 10h1v1h-1zM13 10h1v1h-1zM5 11h1v1h-1zM12 11h1v1h-1zM6 12h6v1h-6zM3 13h12v1h-12zM2 14h1v1h-1zM15 14h1v1h-1zM3 15h12v1h-12z"></path><path fill="#34726a" d="M10 3h1v1h-1zM11 4h1v1h-1zM12 5h1v1h-1zM13 6h1v1h-1zM6 7h2v1h-2zM10 7h2v1h-2zM13 7h1v1h-1zM5 8h1v1h-1zM10 8h4v1h-4zM13 9h1v1h-1zM12 10h1v1h-1zM11 11h1v1h-1z"></path><path fill="#5bac9f" d="M5 7h1v1h-1zM8 7h2v1h-2zM12 7h1v1h-1zM6 8h4v1h-4z"></path><path fill="#fffbe5" d="M6 2h6v1h-6zM7 3h1v1h-1zM6 4h2v1h-2zM5 5h3v1h-3zM4 6h4v1h-4zM4 7h1v1h-1zM4 8h1v1h-1zM4 9h4v1h-4zM5 10h2v1h-2z"></path><path fill="#ffc75d" d="M3 14h10v1h-10z"></path><path fill="#b78e62" d="M13 14h2v1h-2z"></path><path fill="#b0dbcc" d="M8 3h2v1h-2zM8 4h3v1h-3zM8 5h4v1h-4zM8 6h5v1h-5zM8 9h5v1h-5zM7 10h5v1h-5zM6 11h5v1h-5z"></path></svg><strong>生产</strong><span><span class="unit">保存品质、工序和经手人，</span><span class="unit">区分挂机与手作</span></span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#233c42" d="M5 2h10v1h-10zM4 3h1v1h-1zM15 3h1v1h-1zM4 4h1v1h-1zM11 4h1v1h-1zM15 4h1v1h-1zM4 5h1v1h-1zM11 5h1v1h-1zM15 5h1v1h-1zM4 6h1v1h-1zM11 6h5v1h-5zM4 7h1v1h-1zM11 7h1v1h-1zM4 8h1v1h-1zM10 8h5v1h-5zM4 9h1v1h-1zM9 9h1v1h-1zM15 9h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM16 10h1v1h-1zM2 11h7v1h-7zM16 11h1v1h-1zM1 12h1v1h-1zM8 12h1v1h-1zM16 12h1v1h-1zM1 13h1v1h-1zM8 13h1v1h-1zM16 13h1v1h-1zM2 14h8v1h-8zM15 14h1v1h-1zM10 15h5v1h-5z"></path><path fill="#34726a" d="M14 4h1v1h-1zM14 5h1v1h-1z"></path><path fill="#fffbe5" d="M5 3h10v1h-10zM5 4h6v1h-6zM5 5h1v1h-1zM10 5h1v1h-1zM5 6h6v1h-6zM5 7h1v1h-1zM9 7h2v1h-2zM5 8h5v1h-5zM5 9h1v1h-1zM8 9h1v1h-1zM5 10h3v1h-3zM12 10h1v1h-1zM11 11h1v1h-1zM2 12h6v1h-6zM10 12h1v1h-1z"></path><path fill="#ffc75d" d="M11 9h3v1h-3zM10 10h2v1h-2zM13 10h2v1h-2zM9 11h2v1h-2zM12 11h2v1h-2zM15 11h1v1h-1zM9 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM9 13h3v1h-3zM14 13h1v1h-1zM11 14h3v1h-3z"></path><path fill="#e5743a" d="M10 9h1v1h-1zM14 9h1v1h-1zM9 10h1v1h-1zM15 10h1v1h-1zM14 11h1v1h-1zM11 12h1v1h-1zM13 12h2v1h-2zM12 13h2v1h-2zM15 13h1v1h-1zM10 14h1v1h-1zM14 14h1v1h-1z"></path><path fill="#b78e62" d="M6 5h4v1h-4zM6 7h3v1h-3zM6 9h2v1h-2z"></path><path fill="#b0dbcc" d="M12 4h2v1h-2zM12 5h2v1h-2zM2 13h6v1h-6z"></path></svg><strong>交付</strong><span><span class="unit">批量出货或剧情委托</span></span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#233c42" d="M9 2h5v1h-5zM7 3h2v1h-2zM14 3h1v1h-1zM6 4h1v1h-1zM15 4h1v1h-1zM5 5h1v1h-1zM15 5h1v1h-1zM5 6h1v1h-1zM11 6h4v1h-4zM6 7h1v1h-1zM10 7h1v1h-1zM7 8h4v1h-4zM6 9h1v1h-1zM9 9h2v1h-2zM5 10h1v1h-1zM8 10h2v1h-2zM13 10h1v1h-1zM4 11h1v1h-1zM7 11h2v1h-2zM13 11h2v1h-2zM3 12h1v1h-1zM6 12h2v1h-2zM11 12h2v1h-2zM15 12h2v1h-2zM2 13h1v1h-1zM5 13h2v1h-2zM13 13h2v1h-2zM2 14h1v1h-1zM4 14h2v1h-2zM13 14h1v1h-1zM2 15h3v1h-3z"></path><path fill="#34726a" d="M9 3h1v1h-1zM7 4h1v1h-1zM14 4h1v1h-1zM6 5h1v1h-1zM11 5h4v1h-4zM6 6h1v1h-1zM9 6h2v1h-2zM7 7h3v1h-3z"></path><path fill="#fffbe5" d="M10 3h2v1h-2zM8 4h2v1h-2zM7 5h2v1h-2zM7 6h1v1h-1z"></path><path fill="#ffc75d" d="M8 9h1v1h-1zM7 10h1v1h-1zM6 11h1v1h-1zM5 12h1v1h-1zM13 12h2v1h-2zM4 13h1v1h-1z"></path><path fill="#b78e62" d="M7 9h1v1h-1zM6 10h1v1h-1zM5 11h1v1h-1zM4 12h1v1h-1zM3 13h1v1h-1zM3 14h1v1h-1z"></path><path fill="#b0dbcc" d="M12 3h2v1h-2zM10 4h4v1h-4zM9 5h2v1h-2zM8 6h1v1h-1z"></path></svg><strong>升级</strong><span><span class="unit">添置工具，</span><span class="unit">招募帮工</span></span></li>
+</ol><div class="return-line"><span>带着新工具和帮工，安排下一批生产</span></div></div>
+     </section>
+   </div>
+   <div class="wrap chapters" role="region" aria-label="项目资料">
+    <section id="design" class="study">
+     <div class="essay" id="notes">
+       <div class="topic">系统衔接</div><h2><span class="unit">如何结合复杂的系统</span></h2><p><span class="unit">游戏</span>的核心循环是生产、<span class="unit">交付</span>、升级，各模块下又包含有很多子系统，本作的核心难点在于如何使这些系统多而不乱</p>
+<p>以生产为说明，本作生产线为<span class="unit">六道工艺</span>，生产方式分为<span class="unit">玩家</span><span class="unit">手动</span>制作、<span class="unit">玩家</span>被动制作、雇工<span class="unit">挂机</span>制作。<span class="unit">设计</span>时，每道<span class="unit">工艺</span>都可以由<span class="unit">三种生产方式</span>制作，不同<span class="unit">工艺</span>产出不同<span class="unit">产物</span>，不同生产方式为<span class="unit">产物</span>打上不同标签，便可以很好区分。</p><section class="subpoint"><div class="topic">经营选择</div><h2><span class="unit">手动和挂机产品各自的去处</span></h2><p><span class="unit">当挂机收益明显提高时</span>，<span class="unit">手动</span>生产会被<span class="unit">玩家</span>抛弃。</p>
+<p>在<span class="unit">交付</span>时，<span class="unit">设计</span>批量订单和<span class="unit">特殊订单</span>，其中为<span class="unit">特殊订单</span><span class="unit">设计</span><span class="unit">主线剧情</span>，指定某个<span class="unit">工艺</span>必须<span class="unit">手做</span>。呈现“<span class="unit">挂机赚钱</span>，<span class="unit">手动</span>推<span class="unit">剧情</span>”的玩法</p></section>
+     </div>
+     <div class="album" id="gallery" aria-label="一间窑坊实机截图" data-initial="0">
+            <div class="album-nav"><strong>实机画面</strong><span class="count">1 / 5</span>
+              <div class="tools">
+                <button data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button>
+                <button data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+              </div>
+            </div>
+            <button class="main-shot" aria-label="放大查看截图"><img src="assets/kiln/shape.webp" alt="拉坯塑形"><span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path></svg></span></button>
+            <div class="thumbs">
+              <button data-text="拖动口沿、器腹和高度，手上的细微调整会改变这只碗的轮廓。" aria-pressed="true" aria-label="查看拉坯塑形"><img src="assets/kiln/shape.webp" alt="拉坯塑形" loading="lazy"></button>
+              <button data-text="左侧摆着参考纹样，玩家在器身上亲手落笔，作品会保留实际笔迹。" aria-pressed="false" aria-label="查看绘制青花"><img src="assets/kiln/paint.webp" alt="绘制青花" loading="lazy"></button>
+              <button data-text="按工序专长分配帮工。缺少上游材料时，先补齐生产线的缺口。" aria-pressed="false" aria-label="查看雇工协作"><img src="assets/kiln/hire.webp" alt="雇工协作" loading="lazy"></button>
+              <button data-text="挑选合适的库存交货，或把成品留下来，等下一位客人上门。" aria-pressed="false" aria-label="查看订单经营"><img src="assets/kiln/order.webp" alt="订单经营" loading="lazy"></button>
+              <button data-text="把碗交到客人手里，玩家做出的物件有了具体的去处。" aria-pressed="false" aria-label="查看器物故事"><img src="assets/kiln/story.webp" alt="器物故事" loading="lazy"></button>
+            </div>
+            <p class="cap" aria-live="polite"><strong>拉坯塑形</strong><span>拖动口沿、器腹和高度，手上的细微调整会改变这只碗的轮廓。</span></p>
+          </div>
+    </section>
+    <section id="mechanic" class="workbench craft" aria-labelledby="demo-name">
+       <div class="lab" data-kind="kiln">
+        <div class="demo-copy"><h2 id="demo-name">一捧泥，六道工序</h2>
+        <div class="choices">
+                <button data-select="0" aria-pressed="true" data-step-text="挑出三处杂质，交替推揉泥团。清洁与揉制的结果随泥料进入下一道工序。">备泥</button>
+                <button data-select="1" aria-pressed="false" data-step-text="拖动口沿、器腹和高度。宽口与窄口的差别会保留在这件作品的轮廓里。">拉坯</button>
+                <button data-select="2" aria-pressed="false" data-step-text="沿修整区移动刀具。停留太久会留下凹痕，换一种器型，修整的位置也会改变。">利坯</button>
+                <button data-select="3" aria-pressed="false" data-step-text="对照纹样，在器身上一笔笔画出青花。系统保存实际笔迹，同一张图样也能画出不同的碗。">画青花</button>
+                <button data-select="4" aria-pressed="false" data-step-text="把器物浸入釉中，倾转后平稳提起。釉面覆盖程度和提坯动作都会影响这一步的结果。">施釉</button>
+                <button data-select="5" aria-pressed="false" data-step-text="添柴让温度上升，等待使窑温回落。让温度保持在合适区间，开窑时一起看成品。">烧成</button>
+              </div>
+        <p class="explain" aria-live="polite"></p>
+        <p class="source">取自游戏的工序场景美术。项目为两人协作作品。</p></div>
+        <img class="demo-img" src="assets/kiln/clay.webp" alt="备泥工位">
+       </div>
+     </section>
+    <section id="systems" class="rulebook">
+      <div class="rules-head"><h2>系统介绍</h2><section class="challenge"><h3>设计中的难题</h3><p>如何<span class="unit">设计</span>、平衡多个复杂系统？</p></section></div>
+      <table aria-label="一间窑坊的系统规则与玩家选择"><thead><tr><th scope="col">《一间窑坊》</th><th scope="col">规则设计</th><th scope="col">如何影响玩家选择</th></tr></thead>
+       <tbody><tr><th scope="row">手动制作</th><td data-heading="规则设计"><p>备泥去杂、拉坯定形、利坯修边，画<span class="unit">青花</span>后施釉，最后添柴控温。</p></td><td data-heading="如何影响玩家选择"><p>首件教学带<span class="unit">玩家</span>走完<span class="unit">六道工序</span>。<span class="unit">玩家</span>在<span class="unit">手做</span>过程中学到<span class="unit">制瓷</span><span class="unit">工艺</span></p></td></tr>
+<tr><th scope="row">挂机与分工</th><td data-heading="规则设计"><p>窑主和最多<span class="unit">三名帮工</span>可以同时工作，每道工序只安排一人。</p></td><td data-heading="如何影响玩家选择"><p>按<span class="unit">指定品质</span>取料，缺料即停工。<span class="unit">玩家</span>回来后根据积压和缺料<span class="unit">重新派工</span>。</p></td></tr>
+<tr><th scope="row">背包与库存</th><td data-heading="规则设计"><p>按器型、工序、<span class="unit">品质</span>和纹样找货，选半成品续做或批量出售。</p></td><td data-heading="如何影响玩家选择"><p>保留器形与笔迹。交委托时能查到经手记录。</p></td></tr>
+<tr><th scope="row">生产与升级</th><td data-heading="规则设计"><p><span class="unit">设计</span>经验和精通两种<span class="unit">成长系统</span>。</p><p>经验负责整体，完整<span class="unit">制作器具</span>时<span class="unit">提升</span>，<span class="unit">解锁</span>新的器具和高级器具的<span class="unit">挂机</span>。</p><p>精通负责单个<span class="unit">工艺</span>，完成<span class="unit">工艺</span>时<span class="unit">提升</span>，提高该<span class="unit">工艺</span>效率、<span class="unit">解锁</span>该<span class="unit">工艺</span>新<span class="unit">产物</span></p></td><td data-heading="如何影响玩家选择"><p>必须兼顾各个<span class="unit">工艺</span>，而不是侧重某个<span class="unit">工艺</span></p></td></tr>
+<tr><th scope="row">剧情委托</th><td data-heading="规则设计"><p>器具某<span class="unit">工艺</span>必须<span class="unit">手做</span></p></td><td data-heading="如何影响玩家选择"><p>推进主线</p></td></tr>
+</tbody>
+      </table>
+     </section>
+    <div class="continue">
+          <a href="index.html#works"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>作品总览</a>
+          <a href="lucky.html">下一款 <strong>幸运增量</strong> <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></a>
+        </div>
+   </div>
+ </main><dialog class="zoom" aria-label="实机画面大图">
+      <div class="zoom-bar"><span class="count"></span>
+        <button class="close" aria-label="关闭大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"></path></svg></button>
+      </div>
+      <div class="zoom-body">
+        <button data-step="-1" aria-label="上一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button><img alt="">
+        <button data-step="1" aria-label="下一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+      </div>
+      <p class="cap" aria-live="polite"><strong></strong><span></span></p>
+    </dialog>
+    <footer class="wrap foot"><span>© 2026 SueBerry</span>
+      <a href="#top">回到顶部 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"></path></svg></a>
+    </footer>
+  </body>
+</html>

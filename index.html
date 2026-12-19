@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>游戏系统策划作品集 · SueBerry</title>
+    <meta name="description" content="SueBerry 的游戏系统策划作品集，收录增生、一间窑坊、幸运增量、星翼远征的游戏实机与系统设计。">
+    <meta name="theme-color" content="#f9faf7">
+    <link rel="icon" href="assets/shared/berry.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <script defer src="site.js"></script>
+    <script defer src="portfolio.js"></script>
+  </head>
+  <body id="top" class="home">
+    <a href="#main" class="skip">跳到正文</a>
+    <div class="vista">
+      <header class="header">
+        <div class="wrap bar">
+          <a class="brand" href="index.html" aria-label="SueBerry 作品集首页"><img class="berry" src="assets/shared/berry.svg" width="35" height="35" alt="">SueBerry</a>
+          <button type="button" class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="topnav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+        <nav id="topnav" aria-label="主导航">
+            <a href="#works" aria-current="page">作品集</a>
+            <a href="#experience">游戏经历</a>
+          <a href="#analysis">游戏拆解</a>
+          <a href="about.html">关于我</a>
+            <a class="gh" aria-label="SueBerry 的 GitHub 主页（新窗口）" href="https://github.com/SueBerry0603" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .8C5.7.8.6 6 .6 12.3c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.1-3.1 0 0-.5-1.3.2-3.1 0 0 .9-.3 3.2 1.2a10.6 10.6 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.8.2 3.1.2 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.8-10.8C23.5 6 18.3.8 12 .8Z"></path></svg><span>GitHub</span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+          </nav>
+        </div>
+      </header>
+      <div class="wrap welcome" id="main">
+        <div class="greeting">Hi, 我是 SueBerry <span><svg class="spark" aria-hidden="true" viewBox="0 0 16 18" shape-rendering="crispEdges"><path fill="#ba692b" d="M7 0h2v4h2v2h2v2h3v2h-3v2h-2v2H9v4H7v-4H5v-2H3v-2H0V8h3V6h2V4h2z"></path><path fill="#ffc643" d="M7 2h2v4h2v2h2v2h-2v2H9v3H7v-3H5v-2H3V8h2V6h2z"></path><path fill="#fffbb5" d="M7 6h2v2H7z"></path></svg><svg class="spark" aria-hidden="true" viewBox="0 0 16 18" shape-rendering="crispEdges"><path fill="#ba692b" d="M7 0h2v4h2v2h2v2h3v2h-3v2h-2v2H9v4H7v-4H5v-2H3v-2H0V8h3V6h2V4h2z"></path><path fill="#ffc643" d="M7 2h2v4h2v2h2v2h-2v2H9v3H7v-3H5v-2H3V8h2V6h2z"></path><path fill="#fffbb5" d="M7 6h2v2H7z"></path></svg></span></div>
+        <h1>游戏策划作品集</h1>
+        <p>喜欢拆解游戏里的选择，<span class="subtitle-end">也能把想法做成能玩的原型。</span></p><a class="explore" href="#works">浏览作品 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"></path></svg></a>
+      </div>
+      <div class="pixel-edge" aria-hidden="true"></div>
+    </div>
+    <main class="wrap catalogue" id="works" tabindex="-1">
+      <div class="work-head">
+        <h2><svg aria-hidden="true" class="joy" viewBox="0 0 36 24" shape-rendering="crispEdges"><path fill="#17374b" d="M5 2h9v2h8V2h9v2h2v4h1v5h2v8h-2v2h-7v-2h-2v-2H11v2H9v2H2v-2H0v-8h2V8h1V4h2z"></path><path fill="#7ec7b4" d="M5 5h9v2h8V5h9v5h1v5h2v5h-6v-2h-2v-2H10v2H8v2H2v-5h2v-5h1z"></path><path fill="#c6edda" d="M6 5h7v2H6zm17 0h7v2h-7z"></path><path fill="#14314a" d="M9 8h3v3h3v3h-3v3H9v-3H6v-3h3z"></path><path fill="#ff525a" d="M22 12h4v4h-4z"></path><path fill="#ffd151" d="M27 8h4v4h-4z"></path></svg>游戏作品</h2>
+        <div class="view" role="group" aria-label="作品展示方式">
+          <button aria-label="网格视图" aria-pressed="true" data-view="grid" title="网格视图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg></button>
+          <button aria-label="列表视图" aria-pressed="false" data-view="list" title="列表视图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4"></path></svg></button>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="work emergence">
+        <div class="work-cover"><div class="art" role="img" aria-label="《增生》实机主菜单，黑底上的黄色标题与菜单选项"><img class="backdrop" src="assets/emergence/preview.webp" srcset="assets/emergence/preview-800.webp 800w, assets/emergence/preview.webp 1430w" sizes="(max-width: 905px) 80vw, (max-width: 1360px) 40vw, 520px" width="1430" height="808" alt="" draggable="false"></div>
+        <a class="quick" href="https://www.bilibili.com/video/BV1Hfne6WEVW/" aria-label="观看视频《增生》" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="5" width="20" height="15" rx="3"></rect><path d="m9 6-3-4m9 4 3-4M8 11v3m8-3v3"></path></svg>观看视频</a></div><div class="work-text">
+          <div class="work-line">
+            <h3><a class="case-link" href="emergence.html">增生</a></h3><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </div>
+          <div class="genre"><span>动作 Roguelite</span><span>世界观设计</span></div>
+          <p><span class="unit">《增生》</span>是一款用 Unity 制作的<span class="unit">赛博朋克</span><span class="unit">俯视角</span><span class="unit">轻肉鸽</span><span class="unit">游戏</span>，参加<span class="unit">2026TapTap聚光灯 Gamejam</span>。<span class="unit">玩家</span><span class="unit">扮演</span>一名身体不断<span class="unit">失控</span>的<span class="unit">赛博精神病</span><span class="unit">患者</span>，靠冲撞击败<span class="unit">敌人</span>维持生命。每次<span class="unit">发作</span>都会让新的<span class="unit">症状</span>出现，或让已有<span class="unit">症状</span>恶化。</p></div></article>
+        <article class="work kiln">
+        <div class="work-cover"><div class="art" role="img" aria-label="《一间窑坊》启动页，窑形标志和游戏名映在窗边的窑坊里"><img class="backdrop" src="assets/kiln/preview.webp" srcset="assets/kiln/preview-800.webp 800w, assets/kiln/preview.webp 1600w" sizes="(max-width: 905px) 80vw, (max-width: 1360px) 40vw, 520px" width="1600" height="1000" alt="" draggable="false"></div>
+        <a class="quick" href="kiln.html#mechanic" aria-label="工序演示《一间窑坊》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 6Q7 2 2 5v15q5-3 10 1 5-4 10-1V5q-5-3-10 1v15"></path></svg>工序演示</a></div><div class="work-text">
+          <div class="work-line">
+            <h3><a class="case-link" href="kiln.html">一间窑坊</a></h3><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </div>
+          <div class="genre"><span>放置经营</span><span>系统衔接</span></div>
+          <p><span class="unit">《一间窑坊》</span>是两人合作开发的<span class="unit">景德镇</span><span class="unit">制瓷</span>题材放置<span class="unit">经营</span><span class="unit">游戏</span>，参加<span class="unit">波克城市AI游戏创作大赛</span>。<span class="unit">玩家</span><span class="unit">经营</span>一间窑坊，从揉泥、拉坯做到<span class="unit">开窑出货</span>，靠卖瓷器和接订单添置工具、<span class="unit">雇用</span>帮工。</p></div></article>
+        <article class="work lucky">
+        <div class="work-cover"><div class="art" role="img" aria-label="《幸运增量》试玩画面中的红色 PRISM 卡包"><img class="backdrop" src="assets/lucky/preview.webp" srcset="assets/lucky/preview-800.webp 800w, assets/lucky/preview.webp 2088w" sizes="(max-width: 905px) 80vw, (max-width: 1360px) 40vw, 520px" width="2088" height="1020" alt="" draggable="false"></div>
+        <a class="quick" href="play-lucky.html" aria-label="在线试玩《幸运增量》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"></path></svg>在线试玩</a></div><div class="work-text">
+          <div class="work-line">
+            <h3><a class="case-link" href="lucky.html">幸运增量</a></h3><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </div>
+          <div class="genre"><span>抽卡增量</span><span>玩家心理</span></div>
+          <p><span class="unit">《幸运增量》</span>是一款网页<span class="unit">增量</span><span class="unit">游戏</span>原型。在 <span class="unit">SimpleMkt 的 PRISM</span> 拆包交互基础上<span class="unit">设计</span>了抽取、结算和<span class="unit">成长系统</span>。<span class="unit">玩家</span>免费抽卡，奖品自动折算为金币。花费金币升级<span class="unit">技能树</span>，获取单次抽卡的更高<span class="unit">收益</span></p></div></article>
+        <article class="work starwing">
+        <div class="work-cover"><div class="art" role="img" aria-label="《星翼远征》主题插画，白隼战机沿行星边缘与敌机交火"><img class="backdrop" src="assets/starwing/preview.webp" srcset="assets/starwing/preview-800.webp 800w, assets/starwing/preview.webp 1672w" sizes="(max-width: 905px) 46vw, (max-width: 1360px) 22vw, 295px" width="1672" height="941" alt="" draggable="false"></div>
+        <a class="quick" href="play-starwing.html" aria-label="在线试玩《星翼远征》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"></path></svg>在线试玩</a></div><div class="work-text">
+          <div class="work-line">
+            <h3><a class="case-link" href="starwing.html">星翼远征</a></h3><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg>
+          </div>
+          <div class="genre"><span>桌面挂机</span><span>配装成长</span></div>
+          <p><span class="unit">《星翼远征》</span>是一款受<span class="unit">《Task Bar Hero》</span>启发的<span class="unit">像素风</span><span class="unit">挂机</span>射击<span class="unit">游戏</span>，支持网页和 <span class="unit">Windows 桌面模式</span>。战机在任务栏上方自动飞行、射击和拾取<span class="unit">装备</span>，<span class="unit">玩家</span>随时可以回来调整<span class="unit">配装</span>。</p></div></article>
+      </div>
+    <section id="experience" class="collection" aria-labelledby="experience-title">
+        <div class="work-head"><h2 id="experience-title"><img class="sigil" src="assets/shared/trophy.svg" width="34" height="34" alt="">游戏经历</h2><span class="aside-note">展示代表性的 12 款游戏</span></div>
+        <div class="experience">
+          <div class="passport">
+            <p>近十年跨平台游玩时长</p><div class="total">10,000+ <small>小时</small></div>
+            <p class="platforms">PC　/　PS5　/　移动端</p>
+            <div class="two-facts"><div><strong>6,266 <small>小时</small></strong><span>Steam 累计时长</span></div><div><strong>500 <small>强</small></strong><span>守望先锋全球排名</span></div></div>
+          </div>
+          <div class="library"><div class="types" aria-label="按类型查看游戏" role="tablist"><button type="button" role="tab" id="type-0" aria-controls="games-0" aria-selected="true" tabindex="0">长线养成</button><button type="button" role="tab" id="type-1" aria-controls="games-1" aria-selected="false" tabindex="-1">竞技射击</button><button type="button" role="tab" id="type-2" aria-controls="games-2" aria-selected="false" tabindex="-1">角色扮演</button><button type="button" role="tab" id="type-3" aria-controls="games-3" aria-selected="false" tabindex="-1">肉鸽构筑</button></div>
+          <section class="shelf" role="tabpanel" aria-labelledby="type-0" id="games-0"><ul><li>
+           <span class="shelf-art" data-game="warframe"><img src="assets/experience/warframe.webp" srcset="assets/experience/warframe-720.webp 720w, assets/experience/warframe.webp 1600w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1600" height="1549" loading="lazy" decoding="async"></span>
+           <strong>星际战甲</strong>
+           <b class="duration">1,136.5 <small>h</small></b>
+           <span class="medals">成就 <b>171 / 193</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="wind"><img src="assets/experience/wind.webp" srcset="assets/experience/wind-720.webp 720w, assets/experience/wind.webp 1600w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1600" height="1549" loading="lazy" decoding="async"></span>
+           <strong>原神</strong>
+           <b class="duration">1,000 <small>d</small></b>
+           <span class="medals">成就 <b>1,000+</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="fort"><img src="assets/experience/fort.webp" srcset="assets/experience/fort-720.webp 720w, assets/experience/fort.webp 1681w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1681" height="729" loading="lazy" decoding="async"></span>
+           <strong>部落冲突</strong>
+           <b class="duration">10 <small>y</small></b>
+           <span class="medals"> <b>19级大本营</b></span>
+          </li></ul><div class="player-thought"><p>我明白<span class="unit">长线养成</span><span class="unit">游戏</span>的<span class="unit">成长系统</span>，知道资源的来源、<span class="unit">分配</span>带来的影响</p></div></section><section class="shelf" role="tabpanel" aria-labelledby="type-1" id="games-1" hidden><ul><li>
+           <span class="shelf-art" data-game="cs"><img src="assets/experience/cs.webp" srcset="assets/experience/cs-720.webp 720w, assets/experience/cs.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>CS2</strong>
+           <b class="duration">773.4 <small>h</small></b>
+           <span class="medals">成就 <b>1 / 1</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="ow"><img src="assets/experience/ow.webp" srcset="assets/experience/ow-720.webp 720w, assets/experience/ow.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>守望先锋</strong>
+           <b class="duration">700 <small>h</small></b>
+           <span class="medals">排位 <b>全球 500 强</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="apex"><img src="assets/experience/apex.webp" srcset="assets/experience/apex-720.webp 720w, assets/experience/apex.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>Apex 英雄</strong>
+           <b class="duration">432.3 <small>h</small></b>
+           <span class="medals">成就 <b>12 / 12</b></span>
+          </li></ul><div class="player-thought"><p>我明白<span class="unit">游戏的核心节奏</span>，知道哪里是高潮</p></div></section><section class="shelf" role="tabpanel" aria-labelledby="type-2" id="games-2" hidden><ul><li>
+           <span class="shelf-art" data-game="rail"><img src="assets/experience/rail.webp" srcset="assets/experience/rail-720.webp 720w, assets/experience/rail.webp 1600w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1600" height="1549" loading="lazy" decoding="async"></span>
+           <strong>崩坏：星穹铁道</strong>
+           <b class="duration">1,000 <small>d</small></b>
+           <span class="medals">成就 <b>500+</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="cyber"><img src="assets/experience/cyber.webp" srcset="assets/experience/cyber-720.webp 720w, assets/experience/cyber.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>赛博朋克 2077</strong>
+           <b class="duration">305.5 <small>h</small></b>
+           <span class="medals">成就 <b>31 / 57</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="e33"><img src="assets/experience/e33.webp" srcset="assets/experience/e33-720.webp 720w, assets/experience/e33.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>光与影：33号远征队</strong>
+           <b class="duration">102.3 <small>h</small></b>
+           <span class="medals">成就 <b>30 / 55</b></span>
+          </li></ul><div class="player-thought"><p>我明白什么元素可以构筑什么世界，知道<span class="unit">玩家</span>到底沉浸在何处</p></div></section><section class="shelf" role="tabpanel" aria-labelledby="type-3" id="games-3" hidden><ul><li>
+           <span class="shelf-art" data-game="cells"><img src="assets/experience/cells.webp" srcset="assets/experience/cells-720.webp 720w, assets/experience/cells.webp 1438w" sizes="(max-width:720px) 39vw, 232px" alt="" width="1438" height="810" loading="lazy" decoding="async"></span>
+           <strong>死亡细胞</strong>
+           <b class="duration">205 <small>h</small></b>
+           <span class="medals">成就 <b>73 / 121</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="ink"><img src="assets/experience/ink.webp" srcset="assets/experience/ink-720.webp 720w, assets/experience/ink.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>墨境</strong>
+           <b class="duration">165.7 <small>h</small></b>
+           <span class="medals">成就 <b>76 / 86</b></span>
+          </li><li>
+           <span class="shelf-art" data-game="hades"><img src="assets/experience/hades.webp" srcset="assets/experience/hades-720.webp 720w, assets/experience/hades.webp 1920w" sizes="(max-width:720px) 26vw, 184px" alt="" width="1920" height="620" loading="lazy" decoding="async"></span>
+           <strong>哈迪斯</strong>
+           <b class="duration">143.6 <small>h</small></b>
+           <span class="medals">成就 <b>37 / 49</b></span>
+          </li></ul><div class="player-thought"><p>我明白局内外的<span class="unit">规则</span><span class="unit">设计</span>如何影响<span class="unit">玩家</span>的举动</p></div></section></div>
+        </div></section><section id="analysis" class="collection" aria-labelledby="analysis-title">
+      <div class="work-head"><h2 id="analysis-title"><img class="sigil" src="assets/shared/book.svg" width="34" height="34" alt="">游戏拆解</h2>
+      <a class="more" href="https://github.com/SueBerry0603/game-teardown-skill" target="_blank" rel="noopener noreferrer">更多拆解 <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 19 19 5M6 5h13v13"></path></svg></a></div>
+      <article class="paper-feature">
+        <a href="teardown.html" class="paper-art" tabindex="-1" aria-hidden="true">
+        <img class="sheet sheet4" alt="" src="assets/research/p4.webp" loading="lazy"><img class="sheet sheet2" alt="" src="assets/research/p2.webp" loading="lazy"><img class="sheet sheet1" alt="" src="assets/research/p1.webp" loading="lazy">
+        <img class="sigil" src="assets/shared/coin.svg" width="34" height="34" alt=""></a>
+        <div class="paper-copy"><div class="byline">崩坏：星穹铁道　/　4.7 入画奇航</div>
+        <h3>「货币战争」系统拆解</h3>
+        <p>60 个<span class="unit">角色</span>、<span class="unit">29 条羁绊</span>，为什么最后往往只剩几套阵容？从费用、站位和节点节奏，看<span class="unit">角色</span>组合如何展开，又在哪里收窄。</p><div class="reading-links"><a href="teardown.html" class="read-it">在线阅读 <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 12h16m-7-7 7 7-7 7"></path></svg></a></div></div>
+      </article></section></main>
+    <footer class="wrap foot"><span>© 2026 SueBerry</span>
+      <a href="#top">回到顶部 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"></path></svg></a>
+    </footer>
+  </body>
+</html>

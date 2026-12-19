@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>增生 | 系统设计 · SueBerry</title>
+    <meta name="description" content="《增生》是一款用 Unity 制作的赛博朋克俯视角轻肉鸽游戏，参加 2026 TapTap 聚光灯 Game Jam。玩家扮演一名身体不断失控的赛博精神病患者，靠冲撞击败敌人维持生命。每次发作都会让新的症状出现，或让已有症状恶化。">
+    <meta name="theme-color" content="#f9faf7">
+    <link rel="icon" href="assets/shared/berry.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <script defer src="site.js"></script>
+    <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="casebook.css"><script defer src="casebook.js"></script></head>
+  <body id="top" class="case emergence casebook">
+    <a href="#main" class="skip">跳到正文</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="SueBerry 作品集首页"><img class="berry" src="assets/shared/berry.svg" width="35" height="35" alt="">SueBerry</a>
+        <button type="button" class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="topnav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+        <nav id="topnav" aria-label="主导航">
+          <a href="index.html#works" aria-current="page">作品集</a>
+          <a href="index.html#experience">游戏经历</a>
+          <a href="index.html#analysis">游戏拆解</a>
+          <a href="about.html">关于我</a>
+          <a class="gh" aria-label="SueBerry 的 GitHub 主页（新窗口）" href="https://github.com/SueBerry0603" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .8C5.7.8.6 6 .6 12.3c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.1-3.1 0 0-.5-1.3.2-3.1 0 0 .9-.3 3.2 1.2a10.6 10.6 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.8.2 3.1.2 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.8-10.8C23.5 6 18.3.8 12 .8Z"></path></svg><span>GitHub</span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+   <section class="mast" aria-labelledby="game-name">
+    <div class="scene"><div class="art" role="img" aria-label="《增生》实机主菜单，黑底上的黄色标题与菜单选项"><img class="backdrop" src="assets/emergence/preview.webp" srcset="assets/emergence/preview-800.webp 800w, assets/emergence/preview.webp 1430w" sizes="(max-width: 720px) 155vw, (max-width: 1757px) 95vw, 1680px" width="1430" height="808" alt="" draggable="false"></div></div>
+    <div class="wrap dossier"><div class="game-meta"><span>赛博朋克轻肉鸽</span><span>Unity / Windows</span></div><h1 id="game-name">增生</h1><p class="statement">“当血流成一条河，我属于我”</p><p class="pitch"><span>用简单的元素</span>，<wbr><span>撑起一整个世界</span></wbr></p>
+     <div class="actions"><a class="quick" href="https://www.bilibili.com/video/BV1Hfne6WEVW/" aria-label="观看视频《增生》" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="2" y="5" width="20" height="15" rx="3"></rect><path d="m9 6-3-4m9 4 3-4M8 11v3m8-3v3"></path></svg>观看视频<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 19 19 5M6 5h13v13"></path></svg></a><a href="#gallery" data-open><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="8" cy="10" r="2"></circle><path d="m3 18 5-4 4 3 5-6 5 5"></path></svg>实机截图</a></div>
+    </div>
+   </section>
+   <div class="wrap brief">
+     <section class="synopsis"><h2>项目总览</h2><p><span class="unit">《增生》</span>是一款用 Unity 制作的<span class="unit">赛博朋克</span><span class="unit">俯视角</span><span class="unit">轻肉鸽</span><span class="unit">游戏</span>，参加<span class="unit">2026TapTap聚光灯 Gamejam</span>。<span class="unit">玩家</span><span class="unit">扮演</span>一名身体不断<span class="unit">失控</span>的<span class="unit">赛博精神病</span><span class="unit">患者</span>，靠冲撞击败<span class="unit">敌人</span>维持生命。每次<span class="unit">发作</span>都会让新的<span class="unit">症状</span>出现，或让已有<span class="unit">症状</span>恶化。</p></section>
+     <section class="core" id="loop" aria-labelledby="cycle-label">
+       <div class="core-heading"><h2 id="cycle-label">核心循环</h2><p><span class="unit">玩家</span>在<span class="unit">自动追击</span>和<span class="unit">手动</span>爆发之间切换。</p></div>
+       <div class="route"><ol><li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#04202b" d="M11 2h1v1h-1zM14 2h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM9 4h1v1h-1zM11 4h1v1h-1zM14 4h2v1h-2zM9 5h1v1h-1zM15 5h1v1h-1zM5 6h6v1h-6zM14 6h1v1h-1zM4 7h1v1h-1zM10 7h1v1h-1zM14 7h2v1h-2zM3 8h1v1h-1zM11 8h1v1h-1zM15 8h1v1h-1zM3 9h1v1h-1zM11 9h2v1h-2zM15 9h1v1h-1zM1 10h3v1h-3zM12 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM2 12h2v1h-2zM11 12h1v1h-1zM4 13h7v1h-7zM1 14h2v1h-2zM10 14h1v1h-1zM6 15h3v1h-3z"></path><path fill="#22a2b6" d="M11 10h1v1h-1zM8 11h4v1h-4zM4 12h7v1h-7z"></path><path fill="#64e3de" d="M5 7h5v1h-5zM4 8h1v1h-1zM7 8h4v1h-4zM6 9h5v1h-5zM4 10h7v1h-7zM4 11h4v1h-4z"></path><path fill="#e8ffff" d="M5 8h2v1h-2zM4 9h2v1h-2z"></path><path fill="#ffe13c" d="M12 3h2v1h-2zM12 4h1v1h-1zM10 5h2v1h-2zM13 5h2v1h-2zM11 6h3v1h-3zM12 7h2v1h-2zM12 8h3v1h-3z"></path><path fill="#ff6248" d="M13 4h1v1h-1zM12 5h1v1h-1z"></path><path fill="#ddf73c" d="M11 7h1v1h-1z"></path></svg><strong>自动冲撞</strong><span>击杀回血，撞击积熵</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#04202b" d="M6 2h2v1h-2zM10 2h2v1h-2zM4 3h2v1h-2zM8 3h2v1h-2zM12 3h2v1h-2zM3 4h1v1h-1zM8 4h2v1h-2zM14 4h1v1h-1zM3 5h1v1h-1zM8 5h2v1h-2zM14 5h1v1h-1zM2 6h1v1h-1zM8 6h2v1h-2zM15 6h1v1h-1zM2 7h1v1h-1zM8 7h2v1h-2zM15 7h1v1h-1zM3 8h2v1h-2zM8 8h2v1h-2zM13 8h2v1h-2zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h2v1h-2zM11 9h1v1h-1zM15 9h1v1h-1zM2 10h1v1h-1zM6 10h1v1h-1zM8 10h2v1h-2zM11 10h1v1h-1zM15 10h1v1h-1zM2 11h1v1h-1zM6 11h1v1h-1zM8 11h2v1h-2zM11 11h1v1h-1zM15 11h1v1h-1zM3 12h2v1h-2zM8 12h2v1h-2zM13 12h2v1h-2zM4 13h1v1h-1zM8 13h2v1h-2zM13 13h1v1h-1zM5 14h3v1h-3zM10 14h3v1h-3z"></path><path fill="#22a2b6" d="M6 5h1v1h-1zM6 6h1v1h-1zM5 7h2v1h-2zM5 12h2v1h-2zM5 13h1v1h-1z"></path><path fill="#64e3de" d="M6 3h2v1h-2zM4 4h1v1h-1zM6 4h2v1h-2zM4 5h2v1h-2zM7 5h1v1h-1zM3 6h3v1h-3zM7 6h1v1h-1zM3 7h2v1h-2zM7 7h1v1h-1zM5 8h3v1h-3zM3 9h3v1h-3zM7 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM3 11h3v1h-3zM7 11h1v1h-1zM7 12h1v1h-1zM6 13h2v1h-2z"></path><path fill="#e8ffff" d="M5 4h1v1h-1zM4 10h1v1h-1z"></path><path fill="#ffe13c" d="M12 5h1v1h-1zM12 6h1v1h-1zM13 7h1v1h-1zM11 8h2v1h-2zM13 9h2v1h-2zM11 12h2v1h-2z"></path><path fill="#ff6248" d="M14 6h1v1h-1zM14 7h1v1h-1zM14 10h1v1h-1zM14 11h1v1h-1zM12 13h1v1h-1z"></path><path fill="#ddf73c" d="M10 3h2v1h-2zM10 4h4v1h-4zM10 5h2v1h-2zM13 5h1v1h-1zM10 6h2v1h-2zM13 6h1v1h-1zM10 7h3v1h-3zM10 8h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM10 10h1v1h-1zM12 10h2v1h-2zM10 11h1v1h-1zM12 11h2v1h-2zM10 12h1v1h-1zM10 13h2v1h-2z"></path></svg><strong>精神熵满</strong><span>赛博精神病发作</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#04202b" d="M6 1h6v1h-6zM6 2h1v1h-1zM11 2h1v1h-1zM3 3h4v1h-4zM11 3h4v1h-4zM1 4h2v1h-2zM6 4h1v1h-1zM11 4h1v1h-1zM15 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM11 5h1v1h-1zM15 5h2v1h-2zM1 6h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM16 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM11 7h1v1h-1zM16 7h1v1h-1zM1 8h1v1h-1zM6 8h1v1h-1zM11 8h1v1h-1zM16 8h1v1h-1zM1 9h2v1h-2zM6 9h1v1h-1zM11 9h1v1h-1zM15 9h2v1h-2zM2 10h2v1h-2zM6 10h1v1h-1zM11 10h1v1h-1zM14 10h2v1h-2zM3 11h12v1h-12zM7 12h2v1h-2zM6 13h1v1h-1zM9 13h1v1h-1zM5 14h1v1h-1zM10 14h1v1h-1zM6 15h4v1h-4z"></path><path fill="#22a2b6" d="M5 8h1v1h-1zM12 8h1v1h-1zM3 9h3v1h-3zM12 9h3v1h-3zM4 10h2v1h-2zM12 10h2v1h-2z"></path><path fill="#64e3de" d="M3 4h3v1h-3zM12 4h3v1h-3zM2 5h1v1h-1zM4 5h2v1h-2zM12 5h1v1h-1zM14 5h1v1h-1zM2 6h4v1h-4zM12 6h4v1h-4zM2 7h4v1h-4zM12 7h4v1h-4zM2 8h3v1h-3zM13 8h3v1h-3z"></path><path fill="#e8ffff" d="M3 5h1v1h-1zM8 5h2v1h-2zM13 5h1v1h-1zM7 6h4v1h-4zM8 7h2v1h-2zM7 13h2v1h-2zM6 14h4v1h-4z"></path><path fill="#ffe13c" d="M7 2h1v1h-1zM10 2h1v1h-1zM10 9h1v1h-1zM7 10h4v1h-4z"></path><path fill="#ff6248" d="M8 2h2v1h-2zM7 9h3v1h-3z"></path><path fill="#ddf73c" d="M7 3h4v1h-4zM7 4h4v1h-4zM7 5h1v1h-1zM10 5h1v1h-1zM7 7h1v1h-1zM10 7h1v1h-1zM7 8h4v1h-4z"></path></svg><strong>选择症状</strong><span>三选一，强化或新增</span></li>
+<li><svg aria-hidden="true" class="step-art" viewBox="0 0 18 18" shape-rendering="crispEdges"><path fill="#04202b" d="M13 3h3v1h-3zM11 4h2v1h-2zM15 4h1v1h-1zM9 5h2v1h-2zM15 5h1v1h-1zM7 6h2v1h-2zM14 6h1v1h-1zM5 7h2v1h-2zM13 7h1v1h-1zM3 8h2v1h-2zM12 8h1v1h-1zM2 9h1v1h-1zM11 9h1v1h-1zM14 9h2v1h-2zM3 10h1v1h-1zM9 10h2v1h-2zM3 11h1v1h-1zM8 11h1v1h-1zM11 11h2v1h-2zM2 12h1v1h-1zM6 12h2v1h-2zM2 13h1v1h-1zM4 13h2v1h-2zM8 13h2v1h-2zM1 14h3v1h-3z"></path><path fill="#22a2b6" d="M13 6h1v1h-1zM11 8h1v1h-1zM9 9h2v1h-2zM7 10h2v1h-2zM6 11h2v1h-2zM5 12h1v1h-1z"></path><path fill="#64e3de" d="M13 4h1v1h-1zM14 5h1v1h-1zM10 7h3v1h-3zM8 8h3v1h-3zM6 9h3v1h-3zM5 10h2v1h-2zM4 11h2v1h-2zM3 12h2v1h-2zM3 13h1v1h-1z"></path><path fill="#e8ffff" d="M14 4h1v1h-1zM11 5h3v1h-3zM9 6h4v1h-4zM7 7h3v1h-3zM5 8h3v1h-3zM3 9h3v1h-3zM4 10h1v1h-1z"></path></svg><strong>手动穿透</strong><span>瞄准敌群，连续击杀</span></li>
+</ol><div class="return-line"><span>精神熵归零，恢复自动追击</span></div></div>
+     </section>
+   </div>
+   <div class="wrap chapters" role="region" aria-label="项目资料">
+    <section id="design" class="study">
+     <div class="essay" id="notes">
+       <div class="topic">设计语言</div><h2><span class="unit">如何让玩家代入赛博朋克世界</span></h2><p>本作从场景、文本、战斗<span class="unit">设计</span>实现这一目的。</p><dl><div><dt>场景</dt><dd>霓虹招牌、雨雾和警戒线散落在场地四周，将<span class="unit">赛博朋克</span>的典型场景呈现给<span class="unit">玩家</span></dd></div><div><dt>文本</dt><dd>战斗中穿插破碎的短句和网络、义体的<span class="unit">术语</span><span class="unit">描述</span>，而回忆采用疏远疲惫的<span class="unit">描述</span>，使<span class="unit">玩家</span>体会<span class="unit">“高科技，低生活”</span>的<span class="unit">赛博朋克</span>主题</dd></div><div><dt>战斗设计</dt><dd>将战斗简化为小球撞击，常态小球<span class="unit">自动战斗</span>，<span class="unit">赛博精神病</span>状态则把控制权<span class="unit">交还玩家</span>，让<span class="unit">玩家</span>在紧张刺激的<span class="unit">手动操控</span>中沉浸在<span class="unit">赛博朋克</span>世界</dd></div></dl><section class="challenge"><h3>设计中的难题</h3><p><span class="unit">自动战斗</span>容易让人只剩旁观。如果<span class="unit">手动</span>阶段还能轻松扭转一切，前面的<span class="unit">自动战斗</span>又会变成等待。故<span class="unit">设计</span>时增加<span class="unit">手动</span>的性能和危险性，让<span class="unit">玩家</span>必须兼顾二者</p></section>
+     </div>
+     <div class="album" id="gallery" aria-label="增生实机截图" data-initial="0">
+            <div class="album-nav"><strong>实机画面</strong><span class="count">1 / 4</span>
+              <div class="tools">
+                <button data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button>
+                <button data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+              </div>
+            </div>
+            <button class="main-shot" aria-label="放大查看截图"><img src="assets/emergence/game.webp" alt="战斗现场"><span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path></svg></span></button>
+            <div class="thumbs">
+              <button data-text="角色自动追击附近的目标。上方显示精神熵，下方显示血量。熵满时进入手动阶段。" aria-pressed="true" aria-label="查看战斗现场"><img src="assets/emergence/game.webp" alt="战斗现场" loading="lazy"></button>
+              <button data-text="开局的短对话交代角色与身体的关系，为之后的控制权切换埋下伏笔。" aria-pressed="false" aria-label="查看记忆片段"><img src="assets/emergence/talk.webp" alt="记忆片段" loading="lazy"></button>
+              <button data-text="这次崩溃留下存活时间和击杀记录，玩家可以对照自己的历史表现。" aria-pressed="false" aria-label="查看崩溃结算"><img src="assets/emergence/score.webp" alt="崩溃结算" loading="lazy"></button>
+              <button data-text="从主菜单重新出发，或回看之前收集到的记忆。" aria-pressed="false" aria-label="查看主菜单"><img src="assets/emergence/menu.webp" alt="主菜单" loading="lazy"></button>
+            </div>
+            <p class="cap" aria-live="polite"><strong>战斗现场</strong><span>角色自动追击附近的目标。上方显示精神熵，下方显示血量。熵满时进入手动阶段。</span></p>
+          </div>
+    </section>
+    
+    <section id="systems" class="rulebook">
+      <div class="rules-head"><h2>系统介绍</h2></div>
+      <table aria-label="增生的系统规则与玩家选择"><thead><tr><th scope="col">《增生》</th><th scope="col">规则设计</th><th scope="col">如何影响玩家选择</th></tr></thead>
+       <tbody><tr><th scope="row">战斗系统</th><td data-heading="规则设计"><p>血量不断减少，杀敌回血。清醒时小球<span class="unit">自动追击</span>，撞击<span class="unit">敌人</span>能<span class="unit">增熵</span>。<span class="unit">熵满</span>则<span class="unit">赛博精神病</span><span class="unit">发作</span>，由<span class="unit">玩家</span><span class="unit">手动操控</span>，熵减<span class="unit">至零</span>则回到<span class="unit">自动战斗</span></p></td><td data-heading="如何影响玩家选择"><p>由清醒状态转为<span class="unit">赛博精神病</span><span class="unit">发作</span>时，<span class="unit">玩家</span>会迫不及待接手战斗</p></td></tr>
+<tr><th scope="row">症状系统</th><td data-heading="规则设计"><p>肉鸽<span class="unit">游戏</span>的构筑系统，每次<span class="unit">三选一</span>。拿到四种<span class="unit">症状</span>后可选副流派，让该流派的牌更常出现。</p></td><td data-heading="如何影响玩家选择"><p><span class="unit">重复</span><span class="unit">选牌</span>，<span class="unit">症状</span>升到三级会出现副作用。选新牌也要考虑负担，超过耐受上限会压低最大生命值。</p></td></tr>
+<tr><th scope="row">记忆系统</th><td data-heading="规则设计"><p>首次发现<span class="unit">症状</span>会唤起一段回忆。局外图鉴保留回忆和记录，下一局从原有能力起步。</p></td><td data-heading="如何影响玩家选择"><p>集齐<span class="unit"> 40 段回忆</span>且有一局存活满<span class="unit"> 5 分钟</span>，便能看到结局。<span class="unit">玩家</span>想拼全<span class="unit">主角</span>的过去，就得尝试陌生的<span class="unit">症状</span>。</p></td></tr>
+</tbody>
+      </table>
+     </section>
+    <div class="continue">
+          <a href="index.html#works"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>作品总览</a>
+          <a href="kiln.html">下一款 <strong>一间窑坊</strong> <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></a>
+        </div>
+   </div>
+ </main><dialog class="zoom" aria-label="实机画面大图">
+      <div class="zoom-bar"><span class="count"></span>
+        <button class="close" aria-label="关闭大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"></path></svg></button>
+      </div>
+      <div class="zoom-body">
+        <button data-step="-1" aria-label="上一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button><img alt="">
+        <button data-step="1" aria-label="下一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+      </div>
+      <p class="cap" aria-live="polite"><strong></strong><span></span></p>
+    </dialog>
+    <footer class="wrap foot"><span>© 2026 SueBerry</span>
+      <a href="#top">回到顶部 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"></path></svg></a>
+    </footer>
+  </body>
+</html>

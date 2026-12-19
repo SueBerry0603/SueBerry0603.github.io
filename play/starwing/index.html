@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>星翼远征 · Starwing</title>
+<link rel="icon" href="assets/starwing.ico">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<header class="bar">
+  <div class="brand"><svg viewBox="0 0 52 32" aria-hidden="true">
+    <path fill="#945027" d="M0 6h18v5h16V6h18v5h-4v5h-5v5h-5v5H14v-5H9v-5H4v-5H0z"/>
+    <path fill="#ffbc33" d="M0 3h17v4h18V3h17v4h-4v5h-5v5h-5v5H14v-5H9v-5H4V7H0z"/>
+    <path fill="#fff1a0" d="M0 3h16v3H0zm36 0h16v3H36z"/>
+    <path fill="#111d33" d="M5 9h12v3H5zm30 0h12v3H35zM9 15h10v3H9zm24 0h10v3H33zM24 0h4v4h4v4h4v4h4v6h-4v4h-4v4h-4v6h-4v-6h-4v-4h-4v-4h-4v-6h4V8h4V4h4z"/>
+    <path fill="#ffad27" d="M24 2h4v6h4v4h6v4h-6v4h-4v8h-4v-8h-4v-4h-6v-4h6V8h4z"/>
+    <path fill="#fff9c6" d="M24 4h4v8h4v4h-4v5h-4v-5h-5v-4h5z"/>
+  </svg>星翼远征</div>
+  <nav>
+    <button data-act="tech"><i data-ico="lab"></i><span>科技</span></button>
+    <button data-act="report"><i data-ico="report"></i><span>战报</span></button>
+  </nav>
+  <div class="wallet">
+    <div title="星币 · 升级战机和强化装备"><i data-ico="coin"></i><b id="gold"></b></div>
+    <div title="星晶 · 扩容、科研和重铸"><i data-ico="gem"></i><b id="gems"></b></div>
+  </div>
+  <div class="system">
+    <button id="sound" data-act="sound" aria-label="切换音效"></button>
+    <button data-act="settings" title="设置与帮助" aria-label="设置与帮助"><i data-ico="gear"></i></button>
+  </div>
+  <button data-act="mini" class="desktop" title="切换为页内迷你战场"><i data-ico="mini"></i><span>迷你模式</span></button>
+  <div id="native" hidden><button data-act="minimize" aria-label="最小化">−</button><button data-act="exit" aria-label="关闭游戏">×</button></div>
+</header>
+<div id="pipBanner" hidden><i data-ico="mini"></i><span id="pipStatus"></span><button data-act="return" class="minor">返回战场</button></div>
+<section id="sky">
+  <div id="orbit"></div>
+  <canvas id="arena" aria-label="星际自动战斗"></canvas>
+  <div class="dragArea"></div>
+  <div id="boss" hidden><span id="bossName"></span><div class="gauge"><div id="bossLife"></div></div></div>
+  <div class="mission">
+    <button data-act="map" class="zone" title="切换航线"><i data-ico="planet"></i><b id="stage"></b><span id="sector"></span><i data-ico="down"></i></button>
+    <div class="track"><span id="wave"></span><div id="ticks"></div><i data-ico="skull"></i></div>
+    <div id="objective"></div>
+  </div>
+  <div class="controls">
+    <button class="autoplay" id="auto" data-act="auto" title="关闭后循环当前关卡"></button>
+    <button class="glass" data-act="speed" title="战斗 1 / 2 / 3 倍速，航行最多加快 50%"><i data-ico="fast"></i><span id="speed"></span></button>
+    <button class="glass" data-act="pause" id="pause" aria-label="暂停或继续"></button>
+    <button class="glass fold" data-act="hangar"><i data-ico="grid"></i><span id="hangarLabel">机库</span></button>
+    <button class="glass fold" data-act="restore"><i data-ico="restore"></i>展开</button>
+    <button class="glass fold nativeExit" data-act="exit" aria-label="关闭游戏">×</button>
+  </div>
+  <div class="meters">
+    <div><i data-ico="heart"></i><div class="gauge"><div id="health"></div><b id="hp"></b></div></div>
+    <div><b id="rank"></b><div class="gauge xp"><div id="xp"></div></div><span id="exp"></span></div>
+  </div>
+  <div id="loot"></div>
+  <div id="progress"><div></div></div>
+  <div id="notice" role="status"></div>
+</section>
+<main id="dock">
+  <section class="panel fighter">
+    <h2><i data-ico="plane"></i>我的战机<span class="power"><i data-ico="bolt"></i>战力 <b id="power"></b></span></h2>
+    <div class="profile">
+      <div class="blueprint">
+        <div class="name">白隼 <b id="lv"></b></div>
+        <div class="scope"></div>
+        <img src="assets/falcon.png" alt="白隼战机" draggable="false">
+        <div class="lines"></div>
+      </div>
+      <div class="stats">
+        <div><i data-ico="atk"></i>攻击力<b id="atk"></b></div>
+        <div><i data-ico="heart"></i>耐久<b id="life"></b></div>
+        <div><i data-ico="rate"></i>射速<b id="rate"></b></div>
+        <div><i data-ico="aim"></i>暴击率<b id="crit"></b></div>
+      </div>
+      <button data-act="upgrade" class="gold big"><i data-ico="up"></i>升级战机<span><i data-ico="coin"></i><b id="cost"></b></span></button>
+    </div>
+  </section>
+  <section class="panel matrix">
+    <h2><i data-ico="grid"></i>装备矩阵<small id="used"></small><button data-act="expand" class="minor right"><i data-ico="expand"></i>扩容</button></h2>
+    <div class="slots" id="boardWrap"><div id="board"></div></div>
+    <footer><span class="tip">同款替换 <kbd>R</kbd> 旋转</span><button class="minor" data-act="quick"><i data-ico="bolt"></i>快速装配</button></footer>
+  </section>
+  <section class="panel cargo">
+    <h2><i data-ico="box"></i>装备仓库<small id="qty"></small><button class="minor right" data-act="sort"><i data-ico="sort"></i>整理</button></h2>
+    <div class="slots" id="bagWrap"><div id="bag"></div></div>
+    <footer><div class="pages"><button class="minor" data-act="prev" aria-label="上一页"><i data-ico="left"></i></button><span id="page"></span><button class="minor" data-act="next" aria-label="下一页"><i data-ico="right"></i></button></div><button class="minor" data-act="scrap"><i data-ico="scrap"></i>回收</button></footer>
+  </section>
+</main>
+<div id="toast" role="status"></div>
+<div id="shade" hidden><section id="popup" role="dialog" aria-modal="true"></section></div>
+<div id="hover" hidden></div>
+<div id="ghost" hidden></div>
+</div>
+<script src="engine.js"></script>
+<script src="graphics.js"></script>
+<script src="ui.js"></script>
+</body></html>
