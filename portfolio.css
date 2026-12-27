@@ -439,3 +439,19 @@
 .skip:not(:focus) {width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap;padding:0}
 .skip:focus {top:0;left:0;color:#112e46}
 .bio-text,.player-thought,.work-text p,.paper-copy p {line-break:strict}
+
+/* The equipment study joins the original four games. */
+.home .duskwood .backdrop {image-rendering:pixelated;object-position:72% 50%}
+@media (min-width:906px) {
+ .home .work-grid:not(.is-list) {grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(13px,1.4vw,21px)}
+}
+@media (min-width:906px) and (max-width:1120px) {
+ .home .work-grid:not(.is-list) .work-line h3 {font-size:19px}
+ .home .work-grid:not(.is-list) .work .genre {font-size:11px;column-gap:3px}
+ .home .work-grid:not(.is-list) .work .genre span+span:before {margin-right:3px}
+ .home .work-grid:not(.is-list) .quick {padding:5px 8px;font-size:12px}
+}
+@media (max-width:905px) {
+ .home .work-grid:not(.is-list) .duskwood {grid-column:1/-1}
+ .home .work-grid:not(.is-list) .duskwood .art {aspect-ratio:2.65}
+}

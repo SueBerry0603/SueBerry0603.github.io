@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>暮林遗迹 | 装备系统设计 · SueBerry</title>
+    <meta name="description" content="《暮林遗迹》是我为刷宝 RPG 做的装备工作台。从一把逐电长剑出发，我把它拆成六个部分，再看看玩家捡到它以后，为什么会留下、强化，或是换掉它。">
+    <meta name="theme-color" content="#f9faf7">
+    <link rel="icon" href="assets/shared/berry.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <script defer src="site.js"></script>
+    <script defer src="portfolio.js"></script>
+  <link rel="stylesheet" href="casebook.css"><script defer src="casebook.js"></script>
+    <link rel="stylesheet" href="duskwood.css">
+    <script src="duskwood.js" defer></script>
+  </head>
+  <body id="top" class="case duskwood casebook">
+    <a href="#main" class="skip">跳到正文</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="SueBerry 作品集首页"><img class="berry" src="assets/shared/berry.svg" width="35" height="35" alt="">SueBerry</a>
+        <button type="button" class="nav-toggle" aria-label="展开导航" aria-expanded="false" aria-controls="topnav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+        <nav id="topnav" aria-label="主导航">
+          <a href="index.html#works" aria-current="page">作品集</a>
+          <a href="index.html#experience">游戏经历</a>
+          <a href="index.html#analysis">游戏拆解</a>
+          <a href="about.html">关于我</a>
+          <a class="gh" aria-label="SueBerry 的 GitHub 主页（新窗口）" href="https://github.com/SueBerry0603" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 .8C5.7.8.6 6 .6 12.3c0 5 3.3 9.3 7.8 10.8.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.3 1 .1-.7.4-1.3.7-1.5-2.5-.3-5.2-1.3-5.2-5.7 0-1.3.4-2.3 1.1-3.1 0 0-.5-1.3.2-3.1 0 0 .9-.3 3.2 1.2a10.6 10.6 0 0 1 5.7 0c2.2-1.5 3.1-1.2 3.1-1.2.7 1.8.2 3.1.2 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.2 5.7.4.4.8 1.1.8 2.1v3.2c0 .4.2.7.8.6a11.5 11.5 0 0 0 7.8-10.8C23.5 6 18.3.8 12 .8Z"></path></svg><span>GitHub</span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+   <section class="mast" aria-labelledby="game-name">
+    <div class="scene"><div class="art" role="img" aria-label="月影林地中，游侠面对晶岩守卫"><img class="backdrop" src="assets/duskwood/preview.png" width="400" height="172" alt="" draggable="false"></div></div>
+    <div class="wrap dossier">
+      <div class="game-meta"><span>刷宝 RPG</span><span>Web / 浏览器</span></div>
+      <h1 id="game-name">暮林遗迹</h1>
+      <p class="statement">一身橙装以后，玩家还会刷什么？</p>
+      <p class="pitch">从《星翼远征》的成长周期说起，<br>谈谈刷宝游戏中的装备设计。</p>
+      <div class="actions"><a class="quick" href="play-duskwood.html" aria-label="打开工作台《暮林遗迹》"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none"><path fill="currentColor" stroke="none" d="M6 3l15 9-15 9z"></path></svg>打开工作台</a><a href="#gallery" data-open><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><circle cx="8" cy="10" r="2"></circle><path d="m3 18 5-4 4 3 5-6 5 5"></path></svg>实机截图</a></div>
+    </div>
+   </section>
+   <div class="wrap brief">
+     <section class="synopsis"><h2>项目总览</h2>
+       <p>《暮林遗迹》是我为刷宝 RPG 做的装备工作台。从一把逐电长剑出发，我把它拆成六个部分，再看看玩家捡到它以后，为什么会留下、强化，或是换掉它。</p>
+     </section>
+     <section class="core" id="loop" aria-labelledby="cycle-label">
+       <div class="core-heading"><h2 id="cycle-label">核心循环</h2><p>一件装备从哪里来，最后去了哪里？</p></div>
+       <div class="route"><ol><li><svg class="step-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 18 6m-7-1 8-2-2 8M4 14l6 6M3 21l2-2"/></svg><strong>选择关卡</strong><span>寻找想要的底材</span></li>
+<li><svg class="step-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V8a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v12H3zM3 11h7m4 0h7m-11-1h4v5h-4z"/></svg><strong>击败守卫</strong><span>拾取掉落装备</span></li>
+<li><svg class="step-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16M4 12h16M4 19h16M8 3v4m8 3v4M9 17v4"/></svg><strong>挑选装备</strong><span>穿戴或分解</span></li>
+<li><svg class="step-art" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v17h17M8 16v-3m5 3V7m5 9V4"/></svg><strong>培养装备</strong><span>强化或洗练</span></li></ol>
+         <div class="return-line"><span>带着新配装，再次挑战守卫</span></div>
+       </div>
+     </section>
+   </div>
+   <div class="wrap chapters" role="region" aria-label="项目资料">
+    <section id="design" class="study">
+     <div class="essay" id="notes">
+       <div class="topic">装备构成</div>
+       <h2>玩家为什么要刷第二把同样的剑？</h2>
+       <p>《星翼远征》有 24 个大关，玩家大概在第三、四个大关就能穿齐橙装。此时装备品质已经到了上限，后面却还有约 20 个大关。可如果调低橙装的掉率，玩家又容易在前期卡关。</p>
+       <p>当时有一个设想，能不能让玩家很早就拿到橙装，再围绕这件装备搭建一套体系？《暮林遗迹》便是对这个设想的一次尝试。</p>
+       <p>以逐电长剑为例，每三次普攻命中就会触发一次落雷，造成相当于攻击力 140% 的伤害。攻击力越高，普攻和落雷的伤害越高。那攻速呢？原本只能打出五剑的时间，攻速提高后也许刚好能打出第六剑，多触发一次落雷。</p>
+       <p>这样一来，玩家已经有了一把逐电长剑，再刷到一把带攻速词缀的，依然有换装的可能。至于换不换，还要看其余几件装备提供了多少攻速，以及这场战斗能打多久。</p>
+     </div>
+     <div class="album" id="gallery" aria-label="暮林遗迹实机截图" data-initial="0">
+            <div class="album-nav"><strong>实机画面</strong><span class="count">1 / 8</span>
+              <div class="tools">
+                <button data-step="-1" aria-label="上一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button>
+                <button data-step="1" aria-label="下一张"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+              </div>
+            </div>
+            <button class="main-shot" aria-label="放大查看截图"><img src="assets/duskwood/studio.png" alt="单件装备"><span><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path></svg></span></button>
+            <div class="thumbs">
+       <button data-text="一件装备 = 底材 + 等级 + 品质 + 固有属性 + 随机词缀 + 特殊效果" aria-pressed="true" aria-label="查看单件装备"><img src="assets/duskwood/studio.png" alt="单件装备" loading="lazy"></button>
+       <button data-text="部位决定装备能出现哪些词缀，装备等级决定能刷到的词缀阶级。" aria-pressed="false" aria-label="查看词缀与阶级"><img src="assets/duskwood/affix.png" alt="词缀与阶级" loading="lazy"></button>
+       <button data-text="雷鸣两件套提高暴击率，四件套额外触发落雷。武器和套装的落雷可以同时生效。" aria-pressed="false" aria-label="查看传奇与套装"><img src="assets/duskwood/set.png" alt="传奇与套装" loading="lazy"></button>
+       <button data-text="选好底材和品质，就能看到它在哪些区域掉落。守卫决定掉落等级，各区域偏重的部位也不同。" aria-pressed="false" aria-label="查看定向掉落"><img src="assets/duskwood/loot.png" alt="定向掉落" loading="lazy"></button>
+       <button data-text="同一件装备可以用于两套配装，强化和洗练的结果也由两套配装共用。" aria-pressed="false" aria-label="查看仓库与强化"><img src="assets/duskwood/storage.png" alt="仓库与强化" loading="lazy"></button>
+       <button data-text="穿上逐电长剑，挑战寒晶巨像。战场下方分别记录武器和套装触发的落雷。" aria-pressed="false" aria-label="查看实战体验"><img src="assets/duskwood/gear.png" alt="实战体验" loading="lazy"></button>
+       <button data-text="品质决定随机词缀的条数和前后缀上限，也决定这件装备能否附加传奇特效。" aria-pressed="false" aria-label="查看品质规则"><img src="assets/duskwood/quality.png" alt="品质规则" loading="lazy"></button>
+       <button data-text="击败守卫后，掉落的装备进入仓库。选中战利品，就能决定穿戴、洗练还是分解。" aria-pressed="false" aria-label="查看战利品"><img src="assets/duskwood/win.png" alt="战利品" loading="lazy"></button>
+      </div>
+      <p class="cap" aria-live="polite"><strong>单件装备</strong><span>一件装备 = 底材 + 等级 + 品质 + 固有属性 + 随机词缀 + 特殊效果</span></p>
+     </div>
+    </section>
+    <section class="parts-guide" id="mechanic" aria-labelledby="blade-title">
+     <h2 id="blade-title">拆开一把逐电长剑</h2>
+     <dl><div><dt>底材</dt><dd><b>逐电长剑</b><span>决定装备部位和固有属性。</span></dd></div><div><dt>等级</dt><dd><b>55 级</b><span>达到 50 级，才有机会出现 T1 疾风。</span></dd></div><div><dt>品质</dt><dd><b>传奇</b><span>可有 3 至 4 条词缀，并附加传奇特效。</span></dd></div><div><dt>固有属性</dt><dd><b>攻击 +32</b><span>每把未强化的逐电长剑都有这项加成。</span></dd></div><div><dt>随机词缀</dt><dd><b>洞察、疾风、撕裂</b><span>同名武器可以有不同的属性组合。</span></dd></div><div><dt>特殊效果</dt><dd><b>落雷</b><span>每三次普攻命中，追加 140% 攻击力的伤害。</span></dd></div></dl>
+    </section>
+    <section id="systems" class="rulebook">
+     <div class="rules-head"><h2>装备循环</h2></div>
+     <table aria-label="暮林遗迹装备系统的功能与设计意图">
+      <thead><tr><th scope="col">《暮林遗迹》</th><th scope="col">规则设计</th><th scope="col">规则如何影响玩家选择</th></tr></thead>
+      <tbody>
+       <tr><th scope="row"><button class="inspect" data-shot="3" aria-label="查看掉落实机图">掉落<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 16l6-6 5 5 2-2 3 3M15 8h1"/></svg></button></th><td data-heading="规则设计"><p>月影林地多出武器，装备为 20 级。霜雾古道多出胸甲，装备为 55 级。</p></td><td data-heading="规则如何影响玩家选择"><p>缺武器就去月影林地，想要 T1 疾风就得去更高等级的区域。</p></td></tr>
+       <tr><th scope="row"><button class="inspect" data-shot="2" aria-label="查看换装实机图">换装<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 16l6-6 5 5 2-2 3 3M15 8h1"/></svg></button></th><td data-heading="规则设计"><p>雷鸣两件套增加 10% 暴击率，四件套能额外触发落雷。</p></td><td data-heading="规则如何影响玩家选择"><p>想换掉雷鸣武器又舍不得落雷，可以先用防具凑齐四件套。</p></td></tr>
+       <tr><th scope="row"><button class="inspect" data-shot="4" aria-label="查看强化实机图">强化<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 16l6-6 5 5 2-2 3 3M15 8h1"/></svg></button></th><td data-heading="规则设计"><p>消耗晶石，按未强化时的固有属性逐级提升。</p></td><td data-heading="规则如何影响玩家选择"><p>强化让旧剑用得更久。新剑要超过旧剑，还得补上强化的差距。</p></td></tr>
+       <tr><th scope="row"><button class="inspect" data-shot="4" aria-label="查看洗练实机图">洗练<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 16l6-6 5 5 2-2 3 3M15 8h1"/></svg></button></th><td data-heading="规则设计"><p>第一次洗练锁定位置。可以保留原词缀，也可以从两条候选中选一条。</p></td><td data-heading="规则如何影响玩家选择"><p>只差一条词缀，我会留下这把剑。想改两条，就得再找一把。</p></td></tr>
+       <tr><th scope="row"><button class="inspect" data-shot="7" aria-label="查看分解实机图">分解<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4zM4 16l6-6 5 5 2-2 3 3M15 8h1"/></svg></button></th><td data-heading="规则设计"><p>闲置装备可以分解为晶石。强化和洗练共用这笔资源。</p></td><td data-heading="规则如何影响玩家选择"><p>没捡到更好的剑，也能攒下晶石。我可以先加攻击，或再洗一次词缀。</p></td></tr>
+      </tbody>
+     </table>
+    </section>
+    <section id="battle" class="battle-story">
+     <div class="case-end"><div class="topic">实战体验</div><h2>两道落雷，从哪里来？</h2>
+     <p>游侠穿上雷鸣四件套，再拿起逐电长剑。第三次普攻命中时，武器和套装各触发了一次落雷，画面里的两道雷几乎叠在一起。</p>
+     <p>我在战斗记录里分开写了这两道雷的伤害。看到各自的贡献，玩家就能决定要不要用防具凑齐四件套，腾出武器的位置，换一种特效。</p>
+     <a href="assets/duskwood/equipment.pdf" download="SueBerry-暮林遗迹-装备系统设计.pdf" class="pdf-link">下载项目 PDF <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+     <a href="play-duskwood.html">进入装备工作台 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"></path></svg></a>
+    </div>
+     <button class="battle-shot" data-shot="5" aria-label="放大实战画面"><img src="assets/duskwood/gear.png" alt="逐电长剑和雷鸣套装各触发一次落雷" loading="lazy"></button>
+    </section>
+    <div class="continue">
+          <a href="index.html#works"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>作品总览</a>
+          <a href="emergence.html">下一款 <strong>增生</strong> <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></a>
+        </div>
+   </div>
+ </main><dialog class="zoom" aria-label="实机画面大图">
+      <div class="zoom-bar"><span class="count"></span>
+        <button class="close" aria-label="关闭大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"></path></svg></button>
+      </div>
+      <div class="zoom-body">
+        <button data-step="-1" aria-label="上一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4M11 5l-7 7 7 7"></path></svg></button><img alt="">
+        <button data-step="1" aria-label="下一张大图"><svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"></path></svg></button>
+      </div>
+      <p class="cap" aria-live="polite"><strong></strong><span></span></p>
+    </dialog>
+    <footer class="wrap foot"><span>© 2026 SueBerry</span>
+      <a href="#top">回到顶部 <svg viewBox="0 0 24 24" class="icon" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"></path></svg></a>
+    </footer>
+  </body>
+</html>
